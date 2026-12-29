@@ -5,7 +5,7 @@
 
 ▶ **Open MeridiStars → https://meridibrand.com/stars/**
 
-> No Ads. No Subscriptions. Just Tools.
+> No Ads. No Subscriptions. Just Stars.
 
 Built from real-life curiosity, together with AI, through a lot of trial and error.<br>
 実際の暮らしの「知りたい」をもとに、AI と一緒に試行錯誤して作りました。
@@ -72,8 +72,8 @@ MeridiStars は空を見上げる道具です。🪨 MeridiGround は足もと�
 
 ## Changelog
 ### v1.4.1 — 2026-12-29
-- 🌌 A favicon on the browser tab, and a cover picture (the Milky Way) when the link is shared.<br>
-  ブラウザのタブに 🌌 のファビコン、リンクを共有したときに天の川の表紙の絵が出るようにしました
+- 🌌 A favicon on the browser tab, and a cover picture (the Milky Way) when the link is shared. Motto updated to “Just Stars.”<br>
+  ブラウザのタブに 🌌 のファビコン、リンクを共有したときに天の川の表紙の絵が出るようにしました。合言葉を「Just Stars.」に
 ### v1.4.0 — 2026-12-16
 - 🎬 **Sky Show**: tonight's constellations and planets, one by one — the sky turns smoothly, gold lines fade in and out, with short myths that say whose story they are.<br>
   今夜の星座と惑星を1つずつ。空がなめらかに回り、金色の線がふわっと浮かんで消えます。どこの話かを書いた短い神話つき
