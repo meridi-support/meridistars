@@ -71,6 +71,9 @@ MeridiStars は空を見上げる道具です。🪨 MeridiGround は足もと�
   GoatCounter によるページビューの数（匿名）だけを計測しています。
 
 ## Changelog
+### v1.4.1 — 2026-12-29
+- 🌌 A favicon on the browser tab, and a cover picture (the Milky Way) when the link is shared.<br>
+  ブラウザのタブに 🌌 のファビコン、リンクを共有したときに天の川の表紙の絵が出るようにしました
 ### v1.4.0 — 2026-12-16
 - 🎬 **Sky Show**: tonight's constellations and planets, one by one — the sky turns smoothly, gold lines fade in and out, with short myths that say whose story they are.<br>
   今夜の星座と惑星を1つずつ。空がなめらかに回り、金色の線がふわっと浮かんで消えます。どこの話かを書いた短い神話つき
